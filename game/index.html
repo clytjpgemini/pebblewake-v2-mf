@@ -1,0 +1,28 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>PEBBLEWAKE — Grand Highland Curling</title>
+  <link rel="stylesheet" href="./styles.css" />
+</head>
+<body>
+  <div id="cabinet" class="cabinet" data-rink="loch">
+    <header id="scoreboard" class="scoreboard" aria-label="Club Scoreboard"></header>
+
+    <main id="sheet-stage" class="sheet-stage">
+      <canvas id="sheet-canvas" width="1280" height="556" aria-label="Overhead curling sheet"></canvas>
+      <div id="toast-banner" class="toast-banner hidden" role="status" aria-live="polite"></div>
+      <div id="overlay-panel" class="overlay-panel hidden"></div>
+    </main>
+
+    <footer id="control-deck" class="control-deck" aria-label="Delivery and Sweep Controls"></footer>
+  </div>
+
+  <div id="modal-backdrop" class="modal-backdrop hidden" role="dialog" aria-modal="true">
+    <div id="modal-card" class="modal-card"></div>
+  </div>
+
+  <script type="module" src="./src/main.js"></script>
+</body>
+</html>
